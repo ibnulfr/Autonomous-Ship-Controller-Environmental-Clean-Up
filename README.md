@@ -6,3 +6,5 @@ Autonomous control design for an environmental clean-up vessel, developed in MAT
 - 100% object recovery
 - Best-case collection time: 50 s
 - Under 2 min requirement achieved
+
+The final controller utilised a spiral search trajectory to prioritise outer objects before converging inward, reducing total collection time while ensuring reliable return-to-base behaviour.
